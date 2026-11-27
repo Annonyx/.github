@@ -12,7 +12,7 @@
 
 ### 🔒 Anyx network
 Наш основной продукт — сервис доступа к частной сети.
-- Бот: [t.me/anyx_bot](https://t.me/annonyx_bot)
+- Бот: [t.me/annonyx_bot](https://t.me/annonyx_bot)
 - Веб: [anyx.win](https://web.anyx.win)
 
 ---
