@@ -1,33 +1,26 @@
-# Annonyx
+# Anyx
 
-Privacy tooling and a TON-native token, built for the Telegram-first crowd.
+Инструменты для приватности, созданные для современных пользователей.
 
-- 🌐 [web.annonyx.ru](https://web.annonyx.ru)
+- 🌐 [anyx.win](https://anyx.win)
 - 🤖 [t.me/annonyx_bot](https://t.me/annonyx_bot)
-- 💬 [t.me/anyxxnetwork](https://t.me/anyxxnetwork) — $ANYX community channel
+- 💬 [t.me/anyxxnetwork](https://t.me/anyxxnetwork) — канал сообщества
 
 ---
 
-## Projects
+## Проекты
 
-### 🔒 Annonyx VPN
-Our core product — a VPN accessible right from Telegram.
-- Bot: [t.me/annonyx_bot](https://t.me/annonyx_bot)
-- Web: [web.annonyx.ru](https://web.annonyx.ru)
-
-### 🪙 $ANYX — [web3.anyx.win](https://web3.anyx.win)
-A community-driven jetton on The Open Network (TON): fast, low-fee, and native to Telegram.
-$ANYX already has real utility — it's usable as payment for Annonyx VPN subscriptions — with
-on-chain reputation (Community Hub), staking, and a developer SDK planned next.
+### 🔒 Anyx network
+Наш основной продукт — сервис доступа к частной сети.
+- Бот: [t.me/anyx_bot](https://t.me/annonyx_bot)
+- Веб: [anyx.win](https://web.anyx.win)
 
 ---
 
-## Status
+## Статус
 
-Anyx ($ANYX) is pre-token — no contract deployed yet. Presale and public listing details will be
-announced through the [Telegram channel](https://t.me/anyxxnetwork) first.
+Проект находится на стадии активной разработки. Следите за обновлениями в [Telegram-канале](https://t.me/anyxxnetwork).
 
-## Get in touch
+## Связаться с нами
 
-Questions, partnerships, or just want to say hi — [Telegram](https://t.me/anyxxnetwork) is the
-fastest way to reach us.
+Вопросы, партнёрство или просто желание поздороваться — [Telegram](https://t.me/annonyx_help) — самый быстрый способ связаться с нами.
